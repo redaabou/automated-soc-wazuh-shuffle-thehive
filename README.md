@@ -21,15 +21,15 @@ flowchart LR
 ### 1. Shuffle SOAR Workflow Execution
 End-to-end orchestration from Wazuh webhook trigger → SHA-256 regex extraction → VirusTotal v3 enrichment → TheHive 5 alert creation (`201 Created`) → Email notification.
 
-![Shuffle SOAR Workflow](assets/shuffle_canvas.jpg)
+![Shuffle SOAR Workflow](assets/shuffle_canvas.png)
 
 ### 2. Wazuh Discover Telemetry
 Windows 11 Sysmon telemetry (`originalFileName: mimikatz.exe`) triggering custom Rule `100002` (`T1003` — OS Credential Dumping).
 
-![Wazuh Discover Telemetry](assets/wazuh_dashboard.jpg)
+![Wazuh Discover Telemetry](assets/wazuh_dashboard.png)
 
 ### 3. TheHive 5 Automated Alert
 Structured `HIGH` severity alert created automatically by the `soar` service account with endpoint path and file hashes (`MD5`, `SHA-256`, `IMPHASH`).
 
-![TheHive 5 Alert](assets/thehive_alert.jpg)
+![TheHive 5 Alert](assets/thehive_alert.png)
     
