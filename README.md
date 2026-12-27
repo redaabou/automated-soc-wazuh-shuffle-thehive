@@ -12,6 +12,8 @@ flowchart LR
     D -->|HTTP POST /api/v1/alert| E[TheHive 5<br/>reda-soc-automation]
     E -->|201 Created| F[Email Notification<br/>Real-Time Alert]
 
+```
+
 ## Demo & Screenshots
 
 > **Note:** All public IP addresses shown in the demo/screenshots belong to temporary AWS EC2 lab instances that were terminated post-demo. API keys and personal credentials have been rotated or omitted.
